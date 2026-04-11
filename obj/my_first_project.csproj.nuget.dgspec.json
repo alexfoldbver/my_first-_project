@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\git_projects\\my_first_project\\MyClock\\MyClock.csproj": {}
+    "E:\\git_projects\\my_first_project\\my_first_project.csproj": {}
   },
   "projects": {
-    "E:\\git_projects\\my_first_project\\MyClock\\MyClock.csproj": {
+    "E:\\git_projects\\my_first_project\\my_first_project.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\git_projects\\my_first_project\\MyClock\\MyClock.csproj",
-        "projectName": "MyClock",
-        "projectPath": "E:\\git_projects\\my_first_project\\MyClock\\MyClock.csproj",
+        "projectUniqueName": "E:\\git_projects\\my_first_project\\my_first_project.csproj",
+        "projectName": "my_first_project",
+        "projectPath": "E:\\git_projects\\my_first_project\\my_first_project.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "E:\\git_projects\\my_first_project\\MyClock\\obj\\",
+        "outputPath": "E:\\git_projects\\my_first_project\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",

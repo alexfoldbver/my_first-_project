@@ -1,4 +1,4 @@
-﻿namespace MyClock;
+﻿namespace my_first_project;
 
 class Program
 {
